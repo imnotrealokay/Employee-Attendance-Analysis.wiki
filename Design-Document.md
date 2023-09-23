@@ -1,5 +1,5 @@
-1 **Feature buckets**:
+- **Feature buckets**:
 
-2 **Project Design Document**:
+- **Project Design Document**:
 
-3 **Technical Stack**:
+- **Technical Stack**:
