@@ -1,3 +1,4 @@
 Welcome to the Avocado-analysis wiki!
 
-- **Journey Map**: I created the William Journey Map:
+- **Explain the goal of the product in once sentence**: 
+The Goal of the project is the analyze avocado prices for a dataset that I found at:
