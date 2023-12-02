@@ -7,7 +7,7 @@ The goal of the project is to analyze employee attendance data from April to Jun
 The primary users of this product are:
 
 - **Human Resources (HR) Managers:** To understand employee attendance patterns and preferences for better workforce management.
-- **Team Leaders and Managers:** To plan team activities and manage resources effectively.
+- **Team Leaders, Managers and stake holders:** To plan team activities and manage resources effectively.
 - **Health and Safety Officers:** To monitor trends in sick leaves that could indicate health risks like flu or COVID outbreaks.
 
 ### c. Problem Overview - what problem is the product going to solve
